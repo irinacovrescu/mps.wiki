@@ -1,4 +1,3 @@
-# ustwo™ Android Coding Standards
 
 ## Table of contents
 
