@@ -14,7 +14,10 @@ We are developing an **Android application** for jury drawings.
  
  As a contestant, you don't have to log into the application to see the leader board. You can simply enter into "Leader board" section and see every round's result.
 
-If you want to find out more about our project: [Project description](https://ocw.cs.pub.ro/courses/mps/proiect/proiect-1) 
+
+ We developed the application in Android Studio, using Java and the data-base is stored in [Fire Base](https://console.firebase.google.com/project/testproject-38d88/overview).
+
+ If you want to find out more about our project: [Project description](https://ocw.cs.pub.ro/courses/mps/proiect/proiect-1) 
 
 
 
