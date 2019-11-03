@@ -7,3 +7,6 @@ Our code's guidelines are available here: [Android Coding Style](https://github.
 
 
 Also here are some meeting minutes we had during the app's development: [Meeting minutes](https://github.com/irinacovrescu/mps/wiki/Meeting-Minutes) 
+
+
+Hope you like it!
