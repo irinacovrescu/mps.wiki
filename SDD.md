@@ -71,5 +71,6 @@ Componenta front-end este o aplicație Android, ce face legatura intre utilizato
 **5.1.2 Diagrama de arhitectura  **  
 
 
+![Diagrama de arhitectura](file:///home/irina/Downloads/Untitled%20Diagram.png)
 
 
