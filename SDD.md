@@ -111,8 +111,7 @@ vizualiza leader-boardul (Leader board) împărțit pe runde (numarul de runde s
 
 De asemenea cei care detin un cont in aplicatie (admin sau jury) se pot log (Log In).
 
-
-![main](https://user-images.githubusercontent.com/48839945/68147754-74dc5800-ff43-11e9-87c2-332498cd427f.jpg)
+![74634679_2338944242902006_3850617203690831872_n](https://user-images.githubusercontent.com/48839945/68154575-71030280-ff50-11e9-821e-66830a80f010.jpg)
 
 **6.2.1.1 Fereastra de log-in (Auth)**
 
@@ -120,8 +119,7 @@ Din aceasta fereastra se pot conecta doua tipuri de utilizatori:
 * admin: cu credentialele “admin/adminmps”
 * jurat: cu credentialele “jury1/jury1mps” etc. in functie de numarul de jurati setati de admin in fereastra “Set Up Jury”.
 
-
-![auth](https://user-images.githubusercontent.com/48839945/68147813-8b82af00-ff43-11e9-9cf4-5402451d0cc3.jpg)
+![73388537_2474028722875416_1349589319811072000_n](https://user-images.githubusercontent.com/48839945/68154614-90019480-ff50-11e9-8138-698e1f1981af.jpg)
 
 **6.2.1.2 Fereastra de Leader Board (LeaderBoard)**
 
@@ -132,8 +130,7 @@ Aici se afla toate setarile necesare bunei organizari ale concursului: inscriere
 
 De asemenea doar un cont de administrator poate fi conectat. Daca se doreste conectarea de pe un alt dispozitiv, trebuie ca cel conectat in acel moment sa se delogheze.
 
-
-![adminmenu](https://user-images.githubusercontent.com/48839945/68147812-8aea1880-ff43-11e9-9d1a-ec260df1141b.jpg)
+![71946075_2539751382970830_4347286641979686912_n](https://user-images.githubusercontent.com/48839945/68154673-b293ad80-ff50-11e9-8ee5-a15be020e482.jpg)
 
 **6.2.1.1.1.1 Fereastra pentru setare număr jurați (Jury)**
 
@@ -145,8 +142,7 @@ De exemplu, daca numarul setat este “2” conturile de jurat vor fi: jury1, ju
 
 Daca nu se seteaza niciun numar, se va considera “0”, adica niciun jurat nu se va putea loga/vota.
 
-
-![jury](https://user-images.githubusercontent.com/48839945/68147948-c5ec4c00-ff43-11e9-9ac2-ffe995968a64.jpg)
+![73422540_438604606859370_6273604024268750848_n](https://user-images.githubusercontent.com/48839945/68154728-d820b700-ff50-11e9-8b14-be0be91d8847.jpg)
 
 **6.2.1.1.1.2 Fereastra pentru setare concurs(ContestSetUp)**
 
@@ -156,13 +152,15 @@ Se alege tipul de concurs si numarul de serii in care acestia vor intra in concu
 
 Tot in aceasta fereastra se pot seta ponderile pentru criteriile de evaluare in cadrul acestui concurs: 0 - nu se ia in considerare la votare.
 
-![contestsetup](https://user-images.githubusercontent.com/48839945/68147816-8b82af00-ff43-11e9-83ac-5b79a25f297b.jpg)
+![73381241_657682554759553_7041796793884999680_n](https://user-images.githubusercontent.com/48839945/68154785-f4bcef00-ff50-11e9-8f55-9e469c8de414.jpg)
+
 
 **6.2.1.1.1.3 Fereastra pentru setare numar participanti și numele lor (Contestants)**
 
 Se seteaza numarul de participanti din cadrul acestui concurs si numele fiecaruia.
 
-![contestants](https://user-images.githubusercontent.com/48839945/68147815-8b82af00-ff43-11e9-93fc-cdebff904486.jpg)
+![74605496_413101566029634_2368854354154225664_n](https://user-images.githubusercontent.com/48839945/68154817-08685580-ff51-11e9-8d45-846ef7c6c3ec.jpg)
+
 
 **6.2.1.1.2 Fereastra pentru jurat - lista participantilor inscrisi (Grading)**
 
@@ -174,14 +172,22 @@ Dupa ce juratul si-a exprimat votul, numele devine verde.
 
 Participantii descalificati sunt gri.
 
-Dupa ce a votat tot participantii disponibili, pentru a se considera punctajele acordate, un jurat trebuie sa apese pe “submit” pentru a retine in baza de date punctajele.
+Dupa ce a votat tot participantii disponibili, pentru a se considera punctajele acordate, un jurat trebuie sa apese pe “submit” pentru a retine in baza de date punctajele (doar atunci cand toti a acordat note tutuoror participantilor promovati).
 
-!!!!! pune poza cu ei descalificati/ netrecuti in runda urmatoare
+Butonul verde - votat
+Butonul gri - descalificat
+Butonul mov inchis - promovat, dar nevotat
+Butonul mov dechis - nepromovat
 
+![75412070_2447740558880745_7241562160977936384_n](https://user-images.githubusercontent.com/48839945/68154936-5715ef80-ff51-11e9-9654-c99fdb5cf3ac.jpg)
 
-![grading](https://user-images.githubusercontent.com/48839945/68147818-8b82af00-ff43-11e9-8b5e-a8c0fd7ec836.jpg)
 
 **6.2.1.1.2.1 Fereastra pentru formularul de votare**
+
+In functie de criteriile de votare setate de catre administrator din fereastra "Set Up Contest", juratul acorda note unui participant. Pentru ca votul sa fie luat in considerare, trebuie la final sa apese "Done"
+
+![75439289_2492365454178964_5349044968717549568_n](https://user-images.githubusercontent.com/48839945/68155108-b1af4b80-ff51-11e9-8448-14923deb9f5e.jpg)
+
 
 **6.2.1.1.2 Fereastra pentru terminarea votului - submit**
 
