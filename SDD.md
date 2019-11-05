@@ -54,6 +54,34 @@ Nu se utilizează structuri de date temporare cu rol important.
 
 Aplicația folosește fișiere .Java ce implementează functionalitatile și .xml ce implementează designul aplicației.
 
+**4.5 Descrierea bazei de date**
+
+Baza noastra de date este stocata in [RealTime DataBase](https://console.firebase.google.com/project/testproject-38d88/database/testproject-38d88/data), deoarece este o soluție eficientă, cu latență scăzută, pentru aplicațiile mobile care necesită sincronizarea datelor între clienți în timp real.
+
+Structura este asemanatoare unui JSON tree.
+
+**4.5.1 Diagrama schemei bazei de date**
+
+![Screenshot from 2019-11-05 20-36-07](https://user-images.githubusercontent.com/48839945/68235444-ed0e5080-000b-11ea-8d19-3b834d7f58b6.png)
+
+
+**4.5.2 Descrierea tabelelor**
+
+![Screenshot from 2019-11-05 20-36-48](https://user-images.githubusercontent.com/48839945/68235581-2c3ca180-000c-11ea-85d5-aa9b32495a19.png)
+
+_"ADMIN"_ - loggedIn : "true", dupa ce utilizatorul admin s-a logat; daca altcineva doreste sa se logheze cu aceste credentiale, va primi eroare; se face "false" cand organizatorul apasa "Log Out".
+
+![Screenshot from 2019-11-05 20-40-41](https://user-images.githubusercontent.com/48839945/68235798-8b9ab180-000c-11ea-934d-f7512fc73ce5.png)
+
+_"JUDGES"_ - in functie de "nrOfJudges" se genereaza linii in tabelul JUDGES cu id-urile "jurryX", unde X de la 1 la nrOfJudges; loggedIn : "true", dupa ce juratul s-a logat altul nu mai poate fi logat consecutiv, se face "false" dupa ce juratul da "submit"; voted: "true" cand a votat toti participantii disponibili. 
+
+![Screenshot from 2019-11-05 20-45-47](https://user-images.githubusercontent.com/48839945/68236133-44f98700-000d-11ea-8baa-e47108a047e6.png)
+
+_"criteria"_ - toate criteriile pentru formularul de votare; in fereastra "Set Up Contest" se aleg si ponderile pentru aceste criterii si sunt salvate apoi in baza de date in campul "pondere".
+
+
+
+Atunci cand toti juratii sunt logati, se poate porni concursul "Start Contest"; atunci cand toti juratii au votat, se poate opri concursul "Stop Contest".
 
 **5. Modelul arhitectural și modelul componentelor**
 
