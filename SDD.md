@@ -227,5 +227,15 @@ Ajuns aici, juratul si-a exprimat votul pentru toti participantii si a fost deco
 
 ![submit](https://user-images.githubusercontent.com/48839945/68148086-fe8c2580-ff43-11e9-8505-50db98b79a97.jpg)
 
+**7. Elemente de testare**
+**7.1 Elemente critice**
+
+Componenta critica a aplicatiei este interactiunea cu back-end-ul, FireBase. Fara server-ul
+functional, aplicatia este nefunctionala, deoarece stocarea datelor este facuta de catre
+server.
+
+**7.2 Alternative**
+
+Nu am gasit inca o alternativa.
 
 
