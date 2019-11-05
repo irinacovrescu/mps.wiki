@@ -122,12 +122,15 @@ Modulele aplicației trebuie sa acopere următoarele restricții de implementare
 **5.4.2 Diagrama claselor**
 
 
-**6. Modelul interfeței cu utilizatorul **
+**6. Modelul interfeței cu utilizatorul**
     
 **6.1 Succesiunea interfețelor**
 
 In cadrul componentei front-end,  ferestrele aplicatiei sunt afisate respectand un flux stabilit.
 Acest flux este descris in figura de mai jos.
+
+![Untitled Diagram(2)](https://user-images.githubusercontent.com/48839945/68242453-39ac5880-0019-11ea-8a38-962bc10794ec.png)
+
 
 
 **6.2 Ferestrele aplicației**
