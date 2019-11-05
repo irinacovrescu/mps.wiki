@@ -121,6 +121,9 @@ Modulele aplicației trebuie sa acopere următoarele restricții de implementare
 
 **5.4.2 Diagrama claselor**
 
+![Untitled Diagram(3)](https://user-images.githubusercontent.com/48839945/68246889-644edf00-0022-11ea-9f65-8ea60f2f1f6c.png)
+
+
 
 **6. Modelul interfeței cu utilizatorul**
     
