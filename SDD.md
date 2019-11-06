@@ -164,7 +164,8 @@ Aici se afla toate setarile necesare bunei organizari ale concursului: inscriere
 
 De asemenea doar un cont de administrator poate fi conectat. Daca se doreste conectarea de pe un alt dispozitiv, trebuie ca cel conectat in acel moment sa se delogheze.
 
-![71946075_2539751382970830_4347286641979686912_n](https://user-images.githubusercontent.com/48839945/68154673-b293ad80-ff50-11e9-8ee5-a15be020e482.jpg)
+![72657098_951409658579441_1666324857035423744_n](https://user-images.githubusercontent.com/48839945/68290063-fa6d1e80-008f-11ea-8c18-b42842c564d1.jpg)
+
 
 **6.2.1.1.1.1 Fereastra pentru setare număr jurați (Jury)**
 
@@ -186,14 +187,14 @@ Se alege tipul de concurs si numarul de serii in care acestia vor intra in concu
 
 Tot in aceasta fereastra se pot seta ponderile pentru criteriile de evaluare in cadrul acestui concurs: 0 - nu se ia in considerare la votare.
 
-![73381241_657682554759553_7041796793884999680_n](https://user-images.githubusercontent.com/48839945/68154785-f4bcef00-ff50-11e9-8f55-9e469c8de414.jpg)
+![74237641_465034857463517_6259320943022178304_n](https://user-images.githubusercontent.com/48839945/68290155-212b5500-0090-11ea-97c0-9713dad5b8c0.jpg)
 
 
 **6.2.1.1.1.3 Fereastra pentru setare numar participanti și numele lor (Contestants)**
 
 Se seteaza numarul de participanti din cadrul acestui concurs si numele fiecaruia.
 
-![74605496_413101566029634_2368854354154225664_n](https://user-images.githubusercontent.com/48839945/68154817-08685580-ff51-11e9-8d45-846ef7c6c3ec.jpg)
+![75534832_786764931752731_6144823939613851648_n](https://user-images.githubusercontent.com/48839945/68289970-d1e52480-008f-11ea-8406-7ebc927632a9.jpg)
 
 
 **6.2.1.1.2 Fereastra pentru jurat - lista participantilor inscrisi (Grading)**
