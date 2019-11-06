@@ -2,7 +2,7 @@ Una din componentele critice ale aplicatiei noastre a fost conexiunea cu baza de
 
 Problemele aparute din cauza acestuia au fost rezolvate individual de developer-ul care s-a ocupat de componenta.
 
-Daca pe viitor apar probleme cu aceasta componenta, singura solutie ar fi restabilirea conexiunii.
+Daca pe viitor apar probleme cu aceasta componenta, singura solutie ar fi restabilirea conexiunii/ redeschiderea aplicatiei.
 
 Testarea pentru aplicatia noastra a fost facuta manual de catre tester.
 
