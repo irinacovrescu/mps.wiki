@@ -270,6 +270,10 @@ Ajuns aici, juratul si-a exprimat votul pentru toti participantii si a fost deco
 
 **6.2.1.2.1 Fereastra pentru rundele**
 
+
+![71522450_417542135849512_7330499809712799744_n](https://user-images.githubusercontent.com/48839945/68297409-863a7700-009f-11ea-844e-adc8fdebf6f5.jpg)
+
+
 Aici este afisat leader boardul pt fiecare runda.
 
 **7. Elemente de testare**
