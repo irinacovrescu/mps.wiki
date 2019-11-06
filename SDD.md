@@ -196,6 +196,12 @@ Se seteaza numarul de participanti din cadrul acestui concurs si numele fiecarui
 
 ![75534832_786764931752731_6144823939613851648_n](https://user-images.githubusercontent.com/48839945/68289970-d1e52480-008f-11ea-8406-7ebc927632a9.jpg)
 
+**6.2.1.1.1.4 Fereastra pentru vizualizarea participantilor**
+
+Aici admin-ul poate descalifica concurenti si de asemenea poate vedea lista participantilor.
+
+![74417327_554485751977324_5092059246988623872_n](https://user-images.githubusercontent.com/48839945/68290726-19b87b80-0091-11ea-9e1f-756b00463acd.png)
+
 
 **6.2.1.1.2 Fereastra pentru jurat - lista participantilor inscrisi (Grading)**
 
