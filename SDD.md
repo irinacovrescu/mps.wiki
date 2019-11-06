@@ -79,7 +79,20 @@ _"JUDGES"_ - in functie de "nrOfJudges" se genereaza linii in tabelul JUDGES cu 
 
 _"criteria"_ - toate criteriile pentru formularul de votare; in fereastra "Set Up Contest" se aleg si ponderile pentru aceste criterii si sunt salvate apoi in baza de date in campul "pondere".
 
+![Screenshot from 2019-11-06 12-49-42](https://user-images.githubusercontent.com/48839945/68292157-efb48880-0093-11ea-9b58-ce337ad21d98.png)
+![Screenshot from 2019-11-06 12-52-16](https://user-images.githubusercontent.com/48839945/68292327-4d48d500-0094-11ea-8bee-a8437b707497.png)
 
+
+_"participants"_ - se impart participantii pe serii; in fiecare serie este un numar aprox. egal de participanti
+Pentru fiecare participant setam:
+disqualified - daca administratorul l-a descalificat pe concurent sau nu (caz in care juratul nu il va mai putea vota)
+lastRounds_points - punctele din runda precendenta
+name
+outOfCompetition - daca participantul nu a promovat
+thisRound_juriesThatVoted - cati jurati au votat un concurent
+thisRound_number - runda curenta
+thisRound_results - rezultatele pentru runda curenta in functie de categorii
+thisRounds_points - suma punctelor de mai sus
 
 Atunci cand toti juratii sunt logati, se poate porni concursul "Start Contest"; atunci cand toti juratii au votat, se poate opri concursul "Stop Contest".
 
