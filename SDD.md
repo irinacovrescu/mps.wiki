@@ -157,6 +157,12 @@ Din aceasta fereastra se pot conecta doua tipuri de utilizatori:
 
 **6.2.1.2 Fereastra de Leader Board (LeaderBoard)**
 
+In aceasta fereastra poate avea acces orice utilizator, nu neaparat logat.
+In functie de numarul de runde setat de administrator, vor fi generate atatea liste:
+
+![75264796_2578702008880711_5365468635894644736_n](https://user-images.githubusercontent.com/48839945/68291110-d0b4f700-0091-11ea-82cd-3da5a899d885.jpg)
+
+
 **6.2.1.1.1 Fereastra pentru admin (AdminMenu)**
 
 In aceasta pagina are acces doar organizatorul concursului.
@@ -239,6 +245,10 @@ Ajuns aici, juratul si-a exprimat votul pentru toti participantii si a fost deco
 
 
 ![submit](https://user-images.githubusercontent.com/48839945/68148086-fe8c2580-ff43-11e9-8505-50db98b79a97.jpg)
+
+**6.2.1.2.1 Fereastra pentru rundele**
+
+Aici este afisat leader boardul pt fiecare runda.
 
 **7. Elemente de testare**
 **7.1 Elemente critice**
