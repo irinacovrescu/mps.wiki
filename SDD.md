@@ -84,14 +84,23 @@ _"criteria"_ - toate criteriile pentru formularul de votare; in fereastra "Set U
 
 
 _"participants"_ - se impart participantii pe serii; in fiecare serie este un numar aprox. egal de participanti
+
 Pentru fiecare participant setam:
+
 disqualified - daca administratorul l-a descalificat pe concurent sau nu (caz in care juratul nu il va mai putea vota)
+
 lastRounds_points - punctele din runda precendenta
+
 name
+
 outOfCompetition - daca participantul nu a promovat
+
 thisRound_juriesThatVoted - cati jurati au votat un concurent
+
 thisRound_number - runda curenta
+
 thisRound_results - rezultatele pentru runda curenta in functie de categorii
+
 thisRounds_points - suma punctelor de mai sus
 
 Atunci cand toti juratii sunt logati, se poate porni concursul "Start Contest"; atunci cand toti juratii au votat, se poate opri concursul "Stop Contest".
