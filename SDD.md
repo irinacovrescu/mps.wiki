@@ -62,7 +62,7 @@ Structura este asemanatoare unui JSON tree.
 
 **4.5.1 Diagrama schemei bazei de date**
 
-![Screenshot from 2019-11-05 20-36-07](https://user-images.githubusercontent.com/48839945/68235444-ed0e5080-000b-11ea-8d19-3b834d7f58b6.png)
+![Screenshot from 2019-11-06 12-58-40](https://user-images.githubusercontent.com/48839945/68297266-2ba11b00-009f-11ea-8f9a-c9c97a2ea895.png)
 
 
 **4.5.2 Descrierea tabelelor**
