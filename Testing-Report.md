@@ -7,7 +7,7 @@ Daca pe viitor apar probleme cu aceasta componenta, singura solutie ar fi restab
 Testarea pentru aplicatia noastra a fost facuta manual de catre tester.
 
 Toate 
-[Issues](https://github.com/irinacovrescu/mps/issues?utf8=%E2%9C%93&q=is%3Aissue) au fost explicate de catre tester si asignate developer-ului care a implementat functionalitatea.
+[Issues](https://www.meistertask.com/app/project/ptWEEZWo/caricatur-app) au fost explicate de catre tester si asignate developer-ului care a implementat functionalitatea.
 
 Dupa ce fix-ul a fost facut, tester-ul a verificat si inchis issue-ul.
 
